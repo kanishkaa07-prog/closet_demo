@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#F9F5EA"/>
+  <circle cx="310" cy="110" r="95" fill="#F6E8B1" opacity="0.55"/>
+  <circle cx="95" cy="380" r="85" fill="#FAF7F2" opacity="0.7"/>
+  
+  <path d="M144 102h112l44 66-26 22-24-34v164H150V156l-24 34-26-22z" fill="#F6E8B1" stroke="#3A3A3A" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="172" y="102" width="56" height="28" fill="#F9F5EA" stroke="#3A3A3A" stroke-width="2"/>
+
+  <text x="200" y="440" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#3A3A3A" opacity="0.65" letter-spacing="2">POPLIN BLOUSE</text>
+</svg>

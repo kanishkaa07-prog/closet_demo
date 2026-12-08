@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Collection</title>
+  <meta name="description" content="Browse our breathable pastel clothing collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,400&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="shop" data-title="Shop">
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">All Collections</span>
+        <h1>The Wardrobe</h1>
+        <p>Filter by category, search by fabric or style, and tap any piece to pick your size and color.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div id="category-filters" class="filter-pills" role="group" aria-label="Filter by category"></div>
+
+          <div class="shop-controls">
+            <input
+              type="search"
+              id="search-input"
+              class="input-field"
+              placeholder="Search linen, dress, chinos..."
+              aria-label="Search products"
+            />
+            <select id="sort-select" class="select-field" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="results-count" class="results-meta"></p>
+        <div id="shop-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

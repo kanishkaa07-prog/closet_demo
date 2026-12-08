@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Closet By Monika — Everyday Pastel Boutique</title>
+  <meta name="description" content="Breathable everyday clothing crafted in gentle pastels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,400&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <!-- Hero Banner (populated from js/config.js) -->
+    <section id="hero-section" class="hero-section"></section>
+
+    <!-- Shop by Category -->
+    <section class="section" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Curated Wardrobe</span>
+            <h2 id="categories-heading">Shop by Category</h2>
+          </div>
+          <a href="shop.html" class="btn-link">Explore all pieces &rarr;</a>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section section-muted" aria-labelledby="arrivals-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Fresh Off The Loom</span>
+            <h2 id="arrivals-heading">New Arrivals</h2>
+          </div>
+          <a href="shop.html" class="btn-link">View full catalog &rarr;</a>
+        </div>
+        <div id="new-arrivals-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section id="brand-story" class="section" aria-label="Brand Story"></section>
+
+    <!-- Customer Reviews -->
+    <section class="section section-muted" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Community Love</span>
+          <h2 id="reviews-heading">Worn & Loved</h2>
+        </div>
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Instagram-style Strip -->
+    <section class="section" aria-labelledby="instagram-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Studio Journal</span>
+            <h2 id="instagram-heading">Follow Our Days</h2>
+          </div>
+          <a id="instagram-handle-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-link"></a>
+        </div>
+        <div id="instagram-grid" class="instagram-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

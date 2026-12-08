@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#FAF1F0"/>
+  <circle cx="310" cy="110" r="95" fill="#D7E6F0" opacity="0.55"/>
+  <circle cx="95" cy="380" r="85" fill="#FAF7F2" opacity="0.7"/>
+  
+  <path d="M135 120c35-24 95-24 130 0l22 210c-28 16-54 10-72-6l-15-92-15 92c-18 16-44 22-72 6z" fill="#F4D9D6" stroke="#3A3A3A" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M124 334v18m14-15v18m14-15v18m96-18v18m14-15v18m14-15v18" stroke="#3A3A3A" stroke-width="2" stroke-linecap="round"/>
+
+  <text x="200" y="440" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#3A3A3A" opacity="0.65" letter-spacing="2">LINEN SCARF</text>
+</svg>

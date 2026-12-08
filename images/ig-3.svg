@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" fill="#F6E8B1"/>
+  <circle cx="240" cy="80" r="78" fill="#F4D9D6" opacity="0.65"/>
+  <path d="M105 95h110v130H105z" fill="#FAF7F2" stroke="#3A3A3A" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="160" cy="155" r="24" fill="#F6E8B1" stroke="#3A3A3A" stroke-width="2"/>
+  <text x="160" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#3A3A3A" letter-spacing="2">SOFT KNITS</text>
+</svg>
